@@ -12,9 +12,9 @@ from plotly.subplots import make_subplots
 import os
 
 # ── Path resolution ────────────────────────────────────────────────────────
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, "data", "processed")
-MAPS = os.path.join(ROOT, "outputs", "maps")
+ROOT = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(ROOT, "data", "Processed")
+MAPS = os.path.join(ROOT, "Outputs")
 
 st.set_page_config(
     page_title="Crop Residue & Bioenergy Dashboard",
